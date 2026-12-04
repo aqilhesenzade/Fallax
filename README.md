@@ -2,7 +2,7 @@
 
 A two-player bluffing card game built on data structures (CSCI 353 project). Play it in the browser or as a desktop app.
 
-**Play online:** https://aqilhesenzade.github.io/LiarsGI/
+**Play online:** https://aqilhesenzade.github.io/LiarsCards/
 
 ```
 python -m http.server 8000     # web version locally: open http://localhost:8000/
