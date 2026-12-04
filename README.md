@@ -1,6 +1,6 @@
 # Liar's Cards
 
-A two-player bluffing card game built on data structures (CSCI 353 project). Play it in the browser or as a desktop app.
+A two-player bluffing card game built on data structures. Play it in the browser or as a desktop app.
 
 **Play online:** https://aqilhesenzade.github.io/LiarsCards/
 
@@ -40,16 +40,3 @@ The number of target cards in a hand is 2, 3 or 4 (1/3 each), so a player who ha
 The bot turns this into `P(last play is a lie)`, scores every move in hearts (a call is worth `2p - 1`),
 `heapify`s the moves into a max-heap, pops the top 3 and picks one with soft-max probabilities, so it is not predictable.
 Its circular-queue memory adjusts how often it expects you to call.
-
-## Files
-
-| File | Purpose |
-|---|---|
-| `ds.py` | `LinkedList`, `Stack`, `MaxHeap`, `CircularQueue` (written from scratch) |
-| `engine.py` | the rules (no printing, no input) |
-| `bot.py` | probability model and the bot |
-| `gui.py` | desktop version (pygame) |
-| `webapi.py`, `web/`, `index.html` | browser version: the same Python runs in the page with [Pyodide](https://pyodide.org) (copy included in `web/pyodide/`, so no CDN is needed); `webapi.py` is a small JSON bridge that refuses out-of-turn moves and never sends the pile's colours before a call |
-| `bot_lab.py` | experiments: recursion vs memoization, watch the bot learn, bot arena |
-| `test_game.py`, `test_web.py` | unit tests (rules, bot, GUI, bridge, complexity audit) |
-| `gen_complexity.py`, `COMPLEXITY.md` | complexity table generated from the docstrings |
